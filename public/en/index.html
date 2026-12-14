@@ -17,91 +17,26 @@
 <meta name="twitter:image" content="/en/cover.jpg">
 <meta name="twitter:image:alt" content="Lizi in a green scarf outside Meridian Gate">
 <link rel="canonical" href="/en/">
-<link rel="alternate" hreflang="en" href="/en/"><link rel="alternate" hreflang="zh-CN" href="/"><meta property="og:locale" content="en_US"><style>
-*{box-sizing:border-box}
-body{margin:0;background:#102d2b;color:#fffaeb;font:15px/1.7 'PingFang SC','Microsoft YaHei',sans-serif}
-main{position:relative;isolation:isolate;display:flex;align-items:center;min-height:100vh;min-height:100svh;overflow:hidden}
-.art{position:absolute;z-index:-1;inset:0;background:#40708a url(/wumen.jpg) 65% 44%/cover no-repeat}
-.art:before{content:"";position:absolute;inset:-1px;background:linear-gradient(90deg,#082927f7 0%,#0b2d2cd9 20%,#143e38a9 36%,transparent 68%),linear-gradient(0deg,#0a2424c9,transparent 35%)}
-.cat{position:absolute;width:clamp(310px,37vw,810px);bottom:10%;left:70%;transform:translateX(-50%) scaleX(-1)}
-.cat img{display:block;width:100%;position:relative;filter:drop-shadow(1px 3px 3px #361a1440)}
-.cat:before{position:absolute;bottom:1%;left:17%;width:65%;height:11%;content:"";background:radial-gradient(ellipse,#1e110dc7,transparent 69%)}
-.copy{padding:100px 7.8vw 105px}
-h1{font:600 clamp(78px,7.7vw,150px)/1.02 'STXingkai','Georgia','STKaiti','KaiTi',serif;letter-spacing:.01em;margin:0 0 26px -.055em;text-shadow:0 4px 18px #251c1538}
-h1 span{color:#ffdd94;display:block;margin-top:10px}
-h1 b{display:inline-block;font:600 .205em/1.05 'KaiTi',serif;text-align:center;letter-spacing:0;background:#a23e26;border:3px double #f5c48d;border-radius:5px;color:#ffe6b5;padding:.2em;vertical-align:middle;transform:rotate(-7deg);margin-left:12px}
-.eyebrow{font-size:12px;letter-spacing:.32em;color:#f0d095;margin:0 0 30px;display:flex;align-items:center;gap:15px}
-.eyebrow:before{content:"";width:36px;border-top:1px solid}
-.desc{letter-spacing:.07em;margin:0 0 27px;font-size:16px;color:#fff9e8}
-nav{display:flex;gap:12px}
-a,button{appearance:none;text-decoration:none;font:600 15px inherit;font-family:inherit;cursor:pointer;border-radius:50px;border:1px solid #ffe7b6ad;color:#fff6e2;background:#182e28ad;padding:13px 25px;transition:background .2s, transform .2s}
-a:hover,button:hover{transform:translateY(-2px);background:#355550}a:first-child{color:#193932;background:#ffdc91;font-weight:bold;border-color:#ffe1a5}a:first-child:hover{background:#ffe6ad}
-aside{font-size:12px;color:#e0e5d6;letter-spacing:.04em;margin-top:14px}
-#share{position:absolute;top:30px;right:4%;font-size:13px;padding:10px 18px;display:flex;align-items:center;gap:8px}
-footer{position:absolute;bottom:24px;left:7.8vw;right:4%;display:flex;justify-content:space-between;color:#fcecd7cd;letter-spacing:.1em;font-size:11px}
-#message{position:absolute;top:92px;right:4%;font-size:13px;color:#fff;border-radius:10px;background:#153a37;padding:8px 14px}
-#message:empty{display:none}
-.poster .copy{padding:55px 7vw}.poster nav,.poster aside,.poster #share,.poster footer{display:none}.poster .desc{font-size:22px;margin:34px 0 0}.poster h1{font-size:123px}.poster .eyebrow{font-size:16px;margin-bottom:29px}.poster .cat{bottom:4%;width:43vw}
-@media(max-width:740px),(max-aspect-ratio:4/5){
- main{display:block}
- .art{bottom:auto;height:50vh;height:50svh;min-height:315px;background-position:74% 30%}
- .art:before{background:linear-gradient(0deg,#102d2b,transparent 32%)}
- .cat{width:min(71vw,350px);bottom:1%;left:53%}
- .copy{text-align:center;padding:calc(max(50svh,315px) + 6px) 5vw 0}
- .eyebrow{justify-content:center;font-size:11px;letter-spacing:.22em;margin:0 auto 21px;gap:10px}
- .eyebrow:after{content:"";width:36px;border-top:1px solid}
- h1{font-size:min(11.1vw,60px);margin:0 auto 17px;white-space:nowrap}
- h1 span{display:inline}h1 b{display:none}
- .desc{font-size:14px;margin-bottom:22px}
- nav{justify-content:center;gap:9px}
- a{padding:12px 20px;font-size:14px}
- #share{top:calc(14px + env(safe-area-inset-top));padding:8px 14px}
- aside{font-size:11px;letter-spacing:0}
- footer{position:static;justify-content:center;padding:34px 6px 18px}footer span:last-child{display:none}
-}
-
-main .lang{position:absolute;left:4%;top:30px;display:flex;align-items:center;justify-content:center;gap:9px;font:600 14px/18px Arial,sans-serif;padding:10px 17px;z-index:2;background:#18332dc9;color:#fff5dd}
-main .lang:before{content:"";height:15px;width:15px;display:inline-block;border:1.5px solid;box-sizing:border-box;border-radius:50%;background:linear-gradient(transparent 43%,currentColor 45%,currentColor 54%,transparent 56%),radial-gradient(ellipse 32% 65% at center,transparent 67%,currentColor 73% 88%,transparent 95%)}
-main #share{background:#18332dc9;line-height:18px}
-main .lang:hover,main #share:hover{background:#102a24}
-.poster .lang{display:none}
-html[lang=en] body{font-family:"Segoe UI",Arial,sans-serif}
-html[lang=en] .copy{padding-left:8vw}
-html[lang=en] h1{font:600 clamp(78px,9.35vw,158px)/.86 Georgia,"Times New Roman",serif;letter-spacing:-.056em;margin:0 0 28px -.045em}
-html[lang=en] .eyebrow{font:600 12px/1.4 "Segoe UI",sans-serif;letter-spacing:.175em}
-html[lang=en] h1 b{height:1.84em;width:1.84em;margin-left:.64em;vertical-align:middle;transform:rotate(9deg) translateY(-12%);border-radius:.33em;box-shadow:0 5px 14px #39231c47;color:#ffeac0;line-height:0}
-html[lang=en] h1 b svg{width:100%;height:100%}
-html[lang=en] .desc{font:400 clamp(17px,1.4vw,21px)/1.5 "Segoe UI",Arial,sans-serif;letter-spacing:0;max-width:22em}
-html[lang=en] nav a{font-weight:600;line-height:1.45}
-html[lang=en] aside,html[lang=en] footer{letter-spacing:.015em}
-html[lang=en] footer span:last-child{letter-spacing:.2em}
-html[lang=en] .poster .copy{padding:4vw 7vw}
-html[lang=en] .poster .desc{font-size:21px}
-@media(max-width:740px),(max-aspect-ratio:4/5){
- main .lang{top:calc(14px + env(safe-area-inset-top));padding:8px 14px}
- html[lang=en] .copy{padding-left:5vw}
- html[lang=en] .eyebrow{margin-bottom:13px;font-size:clamp(9px,2.56vw,13px)}
- html[lang=en] h1{font-size:min(15vw,80px);line-height:1.08;margin:0 auto 13px;white-space:nowrap}
- html[lang=en] .desc{font-size:16px;max-width:21em;margin:0 auto 21px}
- html[lang=en] main nav a{padding:13px 5vw;font-size:14px;white-space:nowrap}
- html[lang=en] aside{font-size:11px}
- html[lang=en] footer{padding-top:29px;font-size:11px}
-}
-@media(max-width:355px){html[lang=en] main nav a{padding:12px 4vw;font-size:13px}}
-
-</style></head>
-<body><main>
-<div class="art"><div class="cat"><img src="/lizi.png" alt="Lizi, an orange and white cat"></div></div>
-<div class="copy">
-<div class="eyebrow">BEIJING &nbsp; / &nbsp; THE FORBIDDEN CITY</div>
-<h1>Palace <span>Cats<b><svg aria-hidden="true" viewBox="0 0 40 40" fill="currentColor"><ellipse cx="7" cy="17" rx="4" ry="5.6" transform="rotate(-24 7 17)"/><ellipse cx="15" cy="10" rx="4.1" ry="5.8"/><ellipse cx="25" cy="10" rx="4.1" ry="5.8"/><ellipse cx="33" cy="17" rx="4" ry="5.6" transform="rotate(24 33 17)"/><path d="M20 18C13 18 6 27 9 32C11 36 16 33 20 33C24 33 29 36 31 32C34 27 27 18 20 18Z"/></svg></b></span></h1>
-<p class="desc">Follow Lizi through Meridian Gate. Can you find all six cats?</p>
-<nav><a href="./play/">Explore in 3D →</a><a href="./quick/">Quick play</a></nav>
-<aside>3D · 25 MB · Saved in this browser &nbsp; / &nbsp; Quick play · 1 MB</aside>
-</div>
-<a class="lang" href="/" hreflang="zh-CN" lang="zh-CN">中文</a><button id="share" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg>Share</button>
-<div role="status" id="message"></div>
-<footer><span>An independent game. Unaffiliated with the Palace Museum.</span><span>MERIDIAN GATE &nbsp; / &nbsp; CHAPTER 01</span></footer>
+<link rel="alternate" hreflang="en" href="/en/"><link rel="alternate" hreflang="zh-CN" href="/"><meta property="og:locale" content="en_US">
+<meta name="theme-color" content="#65191a">
+<link rel="stylesheet" href="/home.css">
+<link rel="preload" as="image" href="/wumen.jpg">
+</head>
+<body>
+<main>
+  <div class="art" aria-hidden="true">
+    <div class="cat"><img src="/lizi.png" width="1024" height="768" alt=""></div>
+  </div>
+  <div class="tools">
+    <a class="lang" href="/" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg>中文</a>
+    <button id="share" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 14V2m-5 5 5-5 5 5M6 10H3.5v11h17V10H18"/></svg>Share</button>
+  </div>
+  <div class="copy">
+    <h1>Palace <span class="gold">Cats<span class="seal" aria-hidden="true"><svg viewBox="0 0 40 40" fill="currentColor"><ellipse cx="7" cy="17" rx="4" ry="5.6" transform="rotate(-24 7 17)"/><ellipse cx="15" cy="10" rx="4.1" ry="5.8"/><ellipse cx="25" cy="10" rx="4.1" ry="5.8"/><ellipse cx="33" cy="17" rx="4" ry="5.6" transform="rotate(24 33 17)"/><path d="M20 18C13 18 6 27 9 32C11 36 16 33 20 33C24 33 29 36 31 32C34 27 27 18 20 18Z"/></svg></span></span></h1>
+    <p>Find six cats hiding in the Forbidden City.</p>
+    <a class="play" href="./play/">Play now<svg aria-hidden="true" viewBox="0 0 26 18"><path d="M2 9h21m-7-7 7 7-7 7"/></svg></a>
+  </div>
+  <div role="status" id="message"></div>
 </main>
 <script>
 const statusLine=document.getElementById('message')
@@ -109,7 +44,7 @@ document.getElementById('share').onclick=async()=>{
  let url=location.origin+'/en/'
  try{
   if(navigator.share)await navigator.share({title:'Palace Cats · The Forbidden City',text:'Six cats are hiding in the Forbidden City. How many can you find?',url})
-  else{await navigator.clipboard.writeText(url);statusLine.textContent='Link copied. Ready to share on X'}
+  else{await navigator.clipboard.writeText(url);statusLine.textContent='Link copied'}
  }catch(e){if(e.name!=='AbortError')statusLine.textContent=url}
 }
 </script>

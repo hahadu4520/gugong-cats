@@ -24,7 +24,7 @@ for p in files:
             versions.append(data.replace(b"\r\n", b"\n"))
         assert digest in [hashlib.sha256(b).hexdigest()[:12] for b in versions], p
 
-for name in ("index.html", "play/index.html", "quick/index.html", "_worker.js",
+for name in ("index.html", "home.css", "wumen.jpg", "lizi.png", "_worker.js",
              "_headers", "_routes.json", "cover.jpg", "robots.txt", "404.html"):
     assert (root / name).is_file(), name
 routes = json.loads((root / "_routes.json").read_text(encoding="utf8"))
@@ -35,9 +35,14 @@ for locale in ("", "en/"):
     assert f'rel="canonical" href="/{locale}"' in home
     assert home.count(f'content="/{locale}cover.jpg"') == 2
     assert (root / locale / "cover.jpg").is_file()
-    for path in ("play", "quick"):
-        assert (root / locale / path / "index.html").is_file()
-        assert f'href="./{path}/"' in home
+    assert 'rel="stylesheet" href="/home.css"' in home
+    assert (root / locale / "play/index.html").is_file()
+    assert home.count('href="./play/"') == 1
+    assert f'href="{"/" if locale else "/en/"}" hreflang=' in home
+    # The mini game remains available to previous visitors and as a WebGL fallback.
+    assert (root / locale / "quick/index.html").is_file()
+    assert "/quick/" not in home
+    assert not re.search(r"轻量试玩|午门篇|非故宫博物院|Quick play|MB\b|Unaffiliated", home, re.I)
 english = root / "en/play"
 games = list(english.glob("game-*.js"))
 assert len(games) == 1

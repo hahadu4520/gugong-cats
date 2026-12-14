@@ -4,9 +4,9 @@
 
 Follow Lizi from Meridian Gate to the Golden Water Bridges. Hunt for six cats, hop onto the roof with Space and explore 25 illustrated notes about the palace. On touchscreens, swipe up with two fingers to jump. No account is required.
 
-Share the English homepage at `/en/`. The English 3D game lives at `/en/play/` and the three-stop mini game at `/en/quick/`. For a local preview, run `python -m http.server 8080 --bind 127.0.0.1 --directory public` and open http://127.0.0.1:8080/en/ . Serve from the site root so both editions can load the same models and textures.
+Share the English homepage at `/en/`. Play now opens the full game at `/en/play/`. The three-stop mini game remains available at its previous address, `/en/quick/`. For a local preview, run `python -m http.server 8080 --bind 127.0.0.1 --directory public` and open http://127.0.0.1:8080/en/ . Serve from the site root so both editions can load the same models and textures.
 
-从午门出发，陪橘白猫栗子穿过内金水桥，一路找到太和门。手机可先玩三张场景图，完整版能自由走动、调查建筑细节，收集六只猫的图鉴。
+从午门出发，陪橘白猫栗子穿过内金水桥，一路找到太和门。点击“开始找猫”进入三维故宫，调查建筑细节，收集六只猫的图鉴。
 
 ## 运行网站
 
@@ -20,7 +20,8 @@ python -m http.server 8080 --bind 127.0.0.1 --directory public
 ```
 
 - `/` 是首页。分享时请用首页链接。
-- `/quick/` 是轻量试玩，适合手机和低性能设备。
+- `/quick/` 保留给原有链接和无法加载三维场景的设备，中英文首页均不展示试玩入口。
+- 中英文首页共用 `public/home.css`，分享封面分别位于 `public/cover.jpg` 和 `public/en/cover.jpg`。
 - `/play/` 是三维版。使用现代浏览器，需要 WebGL 和 DecompressionStream。游戏脚本在 `public/play/assets/walk-*.js`，其中较小的文件是 Three.js 授权声明。
 - 玩家无需登录。三维进度保存在当前浏览器，换浏览器或域名后进度独立。
 - 中英文首页左上角可以切换语言。同一个网址下，中英文三维版共用存档。英文页面使用独立的分享封面，分享路径为 `/en/`。
