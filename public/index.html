@@ -17,7 +17,7 @@
 <meta name="twitter:image" content="/cover.jpg">
 <meta name="twitter:image:alt" content="戴着绿色领巾的栗子和故宫午门">
 <link rel="canonical" href="/">
-<style>
+<link rel="alternate" hreflang="en" href="/en/"><link rel="alternate" hreflang="zh-CN" href="/"><meta property="og:locale" content="zh_CN"><style>
 *{box-sizing:border-box}
 body{margin:0;background:#102d2b;color:#fffaeb;font:15px/1.7 'PingFang SC','Microsoft YaHei',sans-serif}
 main{position:relative;isolation:isolate;display:flex;align-items:center;min-height:100vh;min-height:100svh;overflow:hidden}
@@ -59,6 +59,36 @@ footer{position:absolute;bottom:24px;left:7.8vw;right:4%;display:flex;justify-co
  aside{font-size:11px;letter-spacing:0}
  footer{position:static;justify-content:center;padding:34px 6px 18px}footer span:last-child{display:none}
 }
+
+main .lang{position:absolute;left:4%;top:30px;display:flex;align-items:center;justify-content:center;gap:9px;font:600 14px/18px Arial,sans-serif;padding:10px 17px;z-index:2;background:#18332dc9;color:#fff5dd}
+main .lang:before{content:"";height:15px;width:15px;display:inline-block;border:1.5px solid;box-sizing:border-box;border-radius:50%;background:linear-gradient(transparent 43%,currentColor 45%,currentColor 54%,transparent 56%),radial-gradient(ellipse 32% 65% at center,transparent 67%,currentColor 73% 88%,transparent 95%)}
+main #share{background:#18332dc9;line-height:18px}
+main .lang:hover,main #share:hover{background:#102a24}
+.poster .lang{display:none}
+html[lang=en] body{font-family:"Segoe UI",Arial,sans-serif}
+html[lang=en] .copy{padding-left:8vw}
+html[lang=en] h1{font:600 clamp(78px,9.35vw,158px)/.86 Georgia,"Times New Roman",serif;letter-spacing:-.056em;margin:0 0 28px -.045em}
+html[lang=en] .eyebrow{font:600 12px/1.4 "Segoe UI",sans-serif;letter-spacing:.175em}
+html[lang=en] h1 b{height:1.84em;width:1.84em;margin-left:.64em;vertical-align:middle;transform:rotate(9deg) translateY(-12%);border-radius:.33em;box-shadow:0 5px 14px #39231c47;color:#ffeac0;line-height:0}
+html[lang=en] h1 b svg{width:100%;height:100%}
+html[lang=en] .desc{font:400 clamp(17px,1.4vw,21px)/1.5 "Segoe UI",Arial,sans-serif;letter-spacing:0;max-width:22em}
+html[lang=en] nav a{font-weight:600;line-height:1.45}
+html[lang=en] aside,html[lang=en] footer{letter-spacing:.015em}
+html[lang=en] footer span:last-child{letter-spacing:.2em}
+html[lang=en] .poster .copy{padding:4vw 7vw}
+html[lang=en] .poster .desc{font-size:21px}
+@media(max-width:740px),(max-aspect-ratio:4/5){
+ main .lang{top:calc(14px + env(safe-area-inset-top));padding:8px 14px}
+ html[lang=en] .copy{padding-left:5vw}
+ html[lang=en] .eyebrow{margin-bottom:13px;font-size:clamp(9px,2.56vw,13px)}
+ html[lang=en] h1{font-size:min(15vw,80px);line-height:1.08;margin:0 auto 13px;white-space:nowrap}
+ html[lang=en] .desc{font-size:16px;max-width:21em;margin:0 auto 21px}
+ html[lang=en] main nav a{padding:13px 5vw;font-size:14px;white-space:nowrap}
+ html[lang=en] aside{font-size:11px}
+ html[lang=en] footer{padding-top:29px;font-size:11px}
+}
+@media(max-width:355px){html[lang=en] main nav a{padding:12px 4vw;font-size:13px}}
+
 </style></head>
 <body><main>
 <div class="art"><div class="cat"><img src="./lizi.png" alt="橘白猫栗子"></div></div>
@@ -69,7 +99,7 @@ footer{position:absolute;bottom:24px;left:7.8vw;right:4%;display:flex;justify-co
 <nav><a href="./play/">进入三维故宫　→</a><a href="./quick/">轻量试玩</a></nav>
 <aside>三维版约 25 MB，进度留在本机　·　试玩版约 1 MB</aside>
 </div>
-<button id="share" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg>分享游戏</button>
+<a class="lang" href="/en/" hreflang="en" lang="en">English</a><button id="share" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg>分享游戏</button>
 <div role="status" id="message"></div>
 <footer><span>独立创作　·　非故宫博物院官方出品</span><span>FIND THE CATS　 /　 THE FORBIDDEN CITY</span></footer>
 </main>

@@ -28,11 +28,30 @@ for name in ("index.html", "play/index.html", "quick/index.html", "_worker.js",
              "_headers", "_routes.json", "cover.jpg", "robots.txt", "404.html"):
     assert (root / name).is_file(), name
 routes = json.loads((root / "_routes.json").read_text(encoding="utf8"))
-assert set(routes["include"]) == {"/", "/index.html"}
+assert set(routes["include"]) == {"/", "/index.html", "/en", "/en/", "/en/index.html"}
+for locale in ("", "en/"):
+    home = (root / locale / "index.html").read_text(encoding="utf8")
+    assert f'property="og:url" content="/{locale}"' in home
+    assert f'rel="canonical" href="/{locale}"' in home
+    assert home.count(f'content="/{locale}cover.jpg"') == 2
+    assert (root / locale / "cover.jpg").is_file()
+    for path in ("play", "quick"):
+        assert (root / locale / path / "index.html").is_file()
+        assert f'href="./{path}/"' in home
+english = root / "en/play"
+games = list(english.glob("game-*.js"))
+assert len(games) == 1
+assert games[0].stem == "game-" + hashlib.sha256(games[0].read_bytes()).hexdigest()[:12]
+assert games[0].name in (english / "index.html").read_text(encoding="utf8")
 for p in files:
     if p.suffix not in {".html", ".css", ".js"}:
         continue
     source = p.read_text(encoding="utf8")
+    if root / "en" in p.parents:
+        for url in re.findall(r"""['"](/(?:play|quick)/assets/[a-zA-Z0-9_.-]+)['"]""",source):
+            assert (root / url.lstrip("/")).is_file(), (p, url)
+        if p.name != "index.html" or p.parent != root / "en":
+            assert not re.search(r"[\u4e00-\u9fff]",source), p
     for url in re.findall(r"""['"](\.?/assets/[a-zA-Z0-9_.-]+)['"]""", source):
         page = root / p.relative_to(root).parts[0]
         assert (page / url.lstrip("/")).is_file(), (p, url)
