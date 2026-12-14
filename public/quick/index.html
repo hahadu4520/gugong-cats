@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="/lizi.png"><title>我在故宫找猫猫 · 三站寻踪</title>
+<link rel="stylesheet" href="./card.css">
+</head>
+<body>
+<main>
+<header><div><small><i></i>  紫 禁 城　/　三 站 寻 踪</small><h1>我在故宫找猫猫</h1></div><div id="tally">相 遇<br><b>0</b> / 3</div></header>
+<div id="view">
+ <div id="image"><img id="scene" src="./assets/gate.jpg" alt="午门门洞与朱红宫墙" draggable="false">
+ <button id="kitty" aria-label="发现一只藏起来的猫"><span id="animal"></span></button>
+ <div id="pulse"></div></div>
+ <div id="tag">一　午门</div>
+ <div id="toast" aria-live="polite"></div>
+</div>
+<section id="lower">
+ <div id="row"><div id="tokens"></div><button id="hint">给个提示</button></div>
+ <div id="tip" aria-live="polite">找找画面里偷偷露出的小耳朵，点一下，看看是谁。</div>
+</section>
+<footer><a style="color:inherit;font-size:13px" href="/">回到游戏首页</a></footer>
+<div id="result" hidden></div>
+</main>
+<script src="./card.js"></script>
+</body></html>

@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/check.py
+!/public/
+!/public/**
+**/.*
+!/.gitignore
+!/.gitattributes
+**/node_modules/
+**/*.log
+**/*.pem
+**/*.key
+**/*.bak
+**/*.zip
+**/Thumbs.db

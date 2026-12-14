@@ -1,0 +1,58 @@
+*{box-sizing:border-box}html{background:#182f2b;color:#1b3b34}
+body{padding:0;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font:14px/1.65 "PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(ellipse at 60% 18%,#345f57,#122d2c)}
+main{overflow:hidden;background:#fbf5e7;max-width:472px;position:relative;width:100%;box-shadow:0 20px 80px #0418185e;border-radius:18px}
+header,#row,#tokens{display:flex;align-items:center;justify-content:space-between}
+header{padding:22px 24px 18px;background:linear-gradient(145deg,#fff9ec,#f4e9d1)}
+h1,h2{font:600 30px/1.24 STKaiti,KaiTi,serif;letter-spacing:1px;margin:5px 0 0}
+small{font-size:11px;color:#92502e;font-weight:600}
+small i{display:inline-block;width:6px;height:6px;background:#b7442c;transform:rotate(45deg);margin:0 4px 1px 0}
+#tally{font-size:12px;text-align:center;color:#a33f2e;border:3px double;line-height:1.26;padding:6px 8px;border-radius:6px;transform:rotate(5deg)}
+#tally b{font:bold 21px Georgia}
+#view{position:relative;overflow:hidden;padding-top:108%;background:#577d83;touch-action:manipulation}
+#image{position:absolute;top:-6%;left:0;width:100%;height:auto}
+#scene{width:100%;display:block;user-select:none;-webkit-user-drag:none}
+button{font:600 14px "PingFang SC","Microsoft YaHei",sans-serif;color:#fff9ed;border:0;background:#1d5449;border-radius:38px;padding:12px 21px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:active{filter:brightness(1.2)}
+#kitty{background:none;border:0;position:absolute;width:13%;height:10.4%;transform:translate(-50%,-50%);padding:0}
+#animal{display:block;position:absolute;top:7%;left:6%;width:88%;height:62%;overflow:hidden;transform-origin:50% 80%;filter:drop-shadow(0px 1px 1px #2e200e57);animation:peek 4s ease-in-out infinite}
+.art{display:block;width:100%;height:auto}
+#kitty.done{animation:pop .42s both;pointer-events:none}
+#kitty.done #animal{overflow:visible;animation:none;top:-22%}
+#tag,#toast{position:absolute;color:#fff6e1;background:#163831eb;box-shadow:0 2px 8px #11241928;pointer-events:none}
+#tag{top:16px;left:18px;letter-spacing:.14em;font-size:13px;padding:6px 14px;border:1px solid #fbe1aa78;border-radius:4px}
+#toast{bottom:14px;left:50%;transform:translateX(-50%);padding:6px 16px;border-radius:36px;white-space:nowrap;font-size:12px}
+#toast:empty{display:none}
+#pulse{pointer-events:none;position:absolute;display:none;transform:translate(-50%,-50%);width:18%;padding-top:18%;border:2px solid #ffe998;border-radius:50%;box-shadow:0 0 0 2px #9f543d99,inset 0 0 14px #ffe885aa}
+#pulse.on{animation:ring 1.5s infinite;display:block}
+#lower{padding:21px 22px 9px}
+#tokens span{display:block;background:#eee4ce;border:1px dashed #c0aa81;border-radius:50%;margin-right:9px;width:45px;height:45px;color:#a58b68;position:relative}
+#tokens span.got{border:1px solid #ba9b63;background:#e4ebd9}
+#tokens svg{width:100%;height:100%}
+#tip{min-height:52px;margin:14px 0 0;color:#554d3e;letter-spacing:.035em}
+footer{font-size:10px;text-align:center;color:#967556;padding:9px 0 17px;border-top:1px solid #e1cfab;margin:0 22px}
+#result{position:absolute;top:0;right:0;left:0;bottom:0;background:linear-gradient(160deg,#fff9e9,#eddbb6);text-align:center;padding:25px 18px;overflow:auto}
+#result h2{margin:12px 0 20px;font-size:30px}
+#result button{margin:16px 0}
+.enc{display:flex;align-items:center;text-align:left;margin:10px auto;background:#fffaf0ca;border:1px solid #c8b08263;border-radius:14px;padding:12px}
+.enc svg{width:24%;flex:none;margin-right:14px}
+.enc strong{font:600 20px STKaiti,KaiTi,serif}
+.enc p{margin:2px 0;color:#5a5448;font-size:13px}
+@keyframes ring{0%{opacity:.5;transform:translate(-50%,-50%) scale(.95)}70%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(1.24)}}
+@keyframes peek{40%,64%,100%,0%{transform:rotate(-7deg)}49%,55%{transform:rotate(5deg) translateY(-4%)}}
+#kitty:not(.done) #animal.left{clip-path:inset(0 0 0 42%);height:69%}
+#kitty:not(.done) #animal.right{clip-path:inset(0 42% 0 0);height:69%}
+#kitty:not(.done) #animal.below{height:43%;top:11%}
+#kitty:not(.done) #animal{width:78%;left:11%}
+#softSound{pointer-events:none}
+@keyframes pop{0%{transform:translate(-50%,-50%)}100%{transform:translate(-50%,-50%) scale(1.42)}}
+@media(max-width:500px){main{border-radius:0;max-width:100%;min-height:100vh;min-height:100svh}header{padding-top:calc(23px + env(safe-area-inset-top,0px))}footer{padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}}
+@media(min-width:501px){main{max-width:min(470px,54vh)}}
+@media(max-height:760px) and (max-width:500px){header{padding:13px 22px}h1{font-size:26px}#view{padding-top:96%}#image{top:-12%}#lower{padding:14px 18px 5px}#tip{margin-top:8px}#result{padding-top:19px}footer{display:none}}
+@media(max-width:500px) and (min-height:790px){
+#view{padding-top:117%}#image{top:-4%}header{padding-bottom:24px}
+#lower{padding:26px 23px 20px}#tip{margin-top:21px;font-size:15px}
+footer{padding-top:15px}
+}
+#result{padding-top:10vh}
+#result small{font-size:12px}
+@media(prefers-reduced-motion:reduce){#animal,#pulse.on{animation:none}}

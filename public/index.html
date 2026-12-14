@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>我在故宫找猫猫 · 从午门出发</title>
+<link rel="icon" type="image/png" href="./lizi.png">
+<meta name="description" content="跟栗子从午门走到太和门。六只宫猫躲在石栏、门洞与铜狮旁，你能把它们都找出来吗？">
+<meta property="og:type" content="website">
+<meta property="og:title" content="我在故宫找猫猫">
+<meta property="og:description" content="跟栗子一起穿过午门，找到六只藏起来的宫猫。">
+<meta property="og:image" content="/cover.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="一只戴着松绿色领巾的橘白猫正从午门前走过。">
+<meta property="og:url" content="/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="我在故宫找猫猫">
+<meta name="twitter:description" content="跟栗子从午门出发，在铜狮旁找找看。">
+<meta name="twitter:image" content="/cover.jpg">
+<meta name="twitter:image:alt" content="戴着绿色领巾的栗子和故宫午门">
+<link rel="canonical" href="/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#102d2b;color:#fffaeb;font:15px/1.7 'PingFang SC','Microsoft YaHei',sans-serif}
+main{position:relative;isolation:isolate;display:flex;align-items:center;min-height:100vh;min-height:100svh;overflow:hidden}
+.art{position:absolute;z-index:-1;inset:0;background:#40708a url(./wumen.jpg) 65% 44%/cover no-repeat}
+.art:before{content:"";position:absolute;inset:-1px;background:linear-gradient(90deg,#082927f7 0%,#0b2d2cd9 20%,#143e38a9 36%,transparent 68%),linear-gradient(0deg,#0a2424c9,transparent 35%)}
+.cat{position:absolute;width:clamp(310px,37vw,810px);bottom:10%;left:70%;transform:translateX(-50%) scaleX(-1)}
+.cat img{display:block;width:100%;position:relative;filter:drop-shadow(1px 3px 3px #361a1440)}
+.cat:before{position:absolute;bottom:1%;left:17%;width:65%;height:11%;content:"";background:radial-gradient(ellipse,#1e110dc7,transparent 69%)}
+.copy{padding:100px 7.8vw 105px}
+h1{font:600 clamp(78px,7.7vw,150px)/1.02 'STXingkai','华文行楷','STKaiti','KaiTi',serif;letter-spacing:.01em;margin:0 0 26px -.055em;text-shadow:0 4px 18px #251c1538}
+h1 span{color:#ffdd94;display:block;margin-top:10px}
+h1 b{display:inline-block;font:600 .205em/1.05 'KaiTi',serif;text-align:center;letter-spacing:0;background:#a23e26;border:3px double #f5c48d;border-radius:5px;color:#ffe6b5;padding:.2em;vertical-align:middle;transform:rotate(-7deg);margin-left:12px}
+.eyebrow{font-size:12px;letter-spacing:.32em;color:#f0d095;margin:0 0 30px;display:flex;align-items:center;gap:15px}
+.eyebrow:before{content:"";width:36px;border-top:1px solid}
+.desc{letter-spacing:.07em;margin:0 0 27px;font-size:16px;color:#fff9e8}
+nav{display:flex;gap:12px}
+a,button{appearance:none;text-decoration:none;font:600 15px inherit;font-family:inherit;cursor:pointer;border-radius:50px;border:1px solid #ffe7b6ad;color:#fff6e2;background:#182e28ad;padding:13px 25px;transition:background .2s, transform .2s}
+a:hover,button:hover{transform:translateY(-2px);background:#355550}a:first-child{color:#193932;background:#ffdc91;font-weight:bold;border-color:#ffe1a5}a:first-child:hover{background:#ffe6ad}
+aside{font-size:12px;color:#e0e5d6;letter-spacing:.04em;margin-top:14px}
+#share{position:absolute;top:30px;right:4%;font-size:13px;padding:10px 18px;display:flex;align-items:center;gap:8px}
+footer{position:absolute;bottom:24px;left:7.8vw;right:4%;display:flex;justify-content:space-between;color:#fcecd7cd;letter-spacing:.1em;font-size:11px}
+#message{position:absolute;top:92px;right:4%;font-size:13px;color:#fff;border-radius:10px;background:#153a37;padding:8px 14px}
+#message:empty{display:none}
+.poster .copy{padding:55px 7vw}.poster nav,.poster aside,.poster #share,.poster footer{display:none}.poster .desc{font-size:22px;margin:34px 0 0}.poster h1{font-size:123px}.poster .eyebrow{font-size:16px;margin-bottom:29px}.poster .cat{bottom:4%;width:43vw}
+@media(max-width:740px),(max-aspect-ratio:4/5){
+ main{display:block}
+ .art{bottom:auto;height:50vh;height:50svh;min-height:315px;background-position:74% 30%}
+ .art:before{background:linear-gradient(0deg,#102d2b,transparent 32%)}
+ .cat{width:min(71vw,350px);bottom:1%;left:53%}
+ .copy{text-align:center;padding:calc(max(50svh,315px) + 6px) 5vw 0}
+ .eyebrow{justify-content:center;font-size:11px;letter-spacing:.22em;margin:0 auto 21px;gap:10px}
+ .eyebrow:after{content:"";width:36px;border-top:1px solid}
+ h1{font-size:min(11.1vw,60px);margin:0 auto 17px;white-space:nowrap}
+ h1 span{display:inline}h1 b{display:none}
+ .desc{font-size:14px;margin-bottom:22px}
+ nav{justify-content:center;gap:9px}
+ a{padding:12px 20px;font-size:14px}
+ #share{top:calc(14px + env(safe-area-inset-top));padding:8px 14px}
+ aside{font-size:11px;letter-spacing:0}
+ footer{position:static;justify-content:center;padding:34px 6px 18px}footer span:last-child{display:none}
+}
+</style></head>
+<body><main>
+<div class="art"><div class="cat"><img src="./lizi.png" alt="橘白猫栗子"></div></div>
+<div class="copy">
+<div class="eyebrow">北京 · 紫禁城　/　午门篇</div>
+<h1>我在故宫<span>找猫猫<b>寻<br>踪</b></span></h1>
+<p class="desc">跟栗子穿过午门，找齐六只宫猫。</p>
+<nav><a href="./play/">进入三维故宫　→</a><a href="./quick/">轻量试玩</a></nav>
+<aside>三维版约 25 MB，进度留在本机　·　试玩版约 1 MB</aside>
+</div>
+<button id="share" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg>分享游戏</button>
+<div role="status" id="message"></div>
+<footer><span>独立创作　·　非故宫博物院官方出品</span><span>FIND THE CATS　 /　 THE FORBIDDEN CITY</span></footer>
+</main>
+<script>
+const statusLine=document.getElementById('message')
+document.getElementById('share').onclick=async()=>{
+ let url=location.origin+'/'
+ try{
+  if(navigator.share)await navigator.share({title:'我在故宫找猫猫',text:'六只宫猫，你能找到几只？',url})
+  else{await navigator.clipboard.writeText(url);statusLine.textContent='链接已复制，可以粘贴到 X'}
+ }catch(e){if(e.name!=='AbortError')statusLine.textContent=url}
+}
+</script>
+</body></html>
